@@ -12,8 +12,8 @@ type TokenDetails = {
 };
 
 const PLACEHOLDERS: TokenDetails = {
-  name: "Hot Pepper",
-  symbol: "$PEPPER",
+  name: "Hot Peppa",
+  symbol: "$PEPPA",
   blockchain: "Sui",
   totalSupply: "TBD",
   decimals: "TBD",
@@ -33,7 +33,7 @@ export default function App() {
             <img src={hotPepperImg} alt="Hot Pepper" className="object-cover w-full h-full" />
           </div>
           <div>
-            <h1 className="text-2xl font-extrabold leading-tight tracking-tight">🔥 Hot Pepper</h1>
+            <h1 className="text-2xl font-extrabold leading-tight tracking-tight">🔥 Hot Peppa</h1>
             <p className="text-xs text-white/80">The spiciest memecoin on Sui</p>
           </div>
         </div>
@@ -52,9 +52,9 @@ export default function App() {
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 bg-black/80 text-amber-400 font-bold px-4 py-2 rounded-2xl shadow-lg hover:scale-105 transition-transform"
-            aria-label="Buy Hot Pepper"
+            aria-label="Buy Hot Peppa"
           >
-            🔥 Buy $PEPPER
+            🔥 Buy $PEPPA
           </a>
         </nav>
       </header>
@@ -64,7 +64,7 @@ export default function App() {
         <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mt-6">
           <div className="space-y-6">
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight drop-shadow-lg">
-              Hot Pepper
+              Hot Peppa
             </h2>
             <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl">
               Bringing the heat to the Sui blockchain. A chaotic, meme-powered token for the spicy-hearted.
@@ -78,7 +78,7 @@ export default function App() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-3 bg-amber-400 text-black px-8 py-4 w-full sm:w-auto rounded-full font-extrabold shadow-2xl hover:brightness-95 transition"
               >
-                🔥 Buy $PEPPER
+                🔥 Buy $PEPPA
               </a>
             </div>
 
@@ -92,15 +92,7 @@ export default function App() {
                 <FaXTwitter />
               </a>
               <a
-                href="https://twitter.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 bg-amber-400 text-black px-6 py-3 rounded-full font-extrabold shadow-2xl hover:brightness-95 transition"
-              >
-                <FaTwitter />
-              </a>
-              <a
-                href="https://t.me/"
+                href="https://t.me/pepperportal"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-amber-400 text-black px-6 py-3 rounded-full font-extrabold shadow-2xl hover:brightness-95 transition"
@@ -115,7 +107,7 @@ export default function App() {
               <div className="absolute inset-0 bg-gradient-to-tr from-black/20 via-transparent to-black/10 pointer-events-none" />
               <img
                 src={hotPepperImg}
-                alt="Hot Pepper Mascot"
+                alt="Hot Peppa Mascot"
                 className="object-cover w-full h-full transform transition-transform hover:scale-105"
               />
 
@@ -129,7 +121,7 @@ export default function App() {
         {/* DETAILS + HOW TO BUY */}
         <section className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="col-span-1 lg:col-span-2 bg-gradient-to-br from-white/6 to-white/3 rounded-2xl p-6 backdrop-blur-md shadow-lg border border-white/10">
-            <h3 className="text-2xl font-bold mb-4">How to Buy Hot Pepper</h3>
+            <h3 className="text-2xl font-bold mb-4">How to Buy Hot Peppa</h3>
             <ol id="how-to-buy" className="space-y-3 text-white/90 list-decimal list-inside ml-4">
               <li>Install a Sui-compatible wallet (e.g., Sui Wallet).</li>
               <li>Buy SUI on an exchange and deposit to your wallet.</li>
@@ -201,7 +193,7 @@ export default function App() {
             <ul className="mt-4 space-y-3 text-white/90">
               <li>• Phase 1 — Seed distribution & community seeding</li>
               <li>• Phase 2 — Meme contests & liquidity launch</li>
-              <li>• Phase 3 — NFT drop for top peppers</li>
+              <li>• Phase 3 — NFT drop for top peppas</li>
               <li>• Phase 4 — Cross-chain spice expansion</li>
             </ul>
           </div>
@@ -241,7 +233,7 @@ export default function App() {
             <div className="mt-6">
               <h4 className="text-sm text-white/80">Call to action</h4>
               <p className="text-white/90">
-                Join the heat — buy a little $PEPPER, join the socials, and post your funniest pepper memes.
+                Join the heat — buy a little $PEPPA, join the socials, and post your funniest peppa memes.
                 The spiciest memes get rewards later!
               </p>
             </div>
@@ -250,7 +242,7 @@ export default function App() {
 
         {/* Footer */}
         <footer className="mt-12 text-center text-white/70 py-8">
-          <p>Hot Pepper © {new Date().getFullYear()}</p>
+          <p>Hot Peppa © {new Date().getFullYear()}</p>
         </footer>
       </main>
     </div>

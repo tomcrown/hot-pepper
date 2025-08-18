@@ -84,7 +84,7 @@ export default function App() {
 
             <div className="mt-2 flex flex-wrap gap-4 text-2xl justify-center sm:justify-start">
               <a
-                href="https://x.com/"
+                href="https://x.com/hotpeppaonsui?t=wfNJ2WHVTsfhcmsgTnhIaQ&s=09"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-amber-400 text-black px-6 py-3 rounded-full font-extrabold shadow-2xl hover:brightness-95 transition"
@@ -202,36 +202,26 @@ export default function App() {
             <h3 className="text-2xl font-bold">Community & Links</h3>
             <div className="mt-4 grid gap-3">
               <a
-                href="https://x.com/"
+                href="https://x.com/hotpeppaonsui?t=wfNJ2WHVTsfhcmsgTnhIaQ&s=09"
                 target="_blank"
                 rel="noreferrer"
                 className="block text-white/90 hover:text-amber-200 underline"
               >
-                X (Twitter): @HotPepperCoin
+                X (Twitter): @hotpeppaonsui
               </a>
+
               <a
-                href="https://twitter.com/"
+                href="https://t.me/pepperportal"
                 target="_blank"
                 rel="noreferrer"
                 className="block text-white/90 hover:text-amber-200 underline"
               >
-                Twitter: @HotPepperCoin
+                Telegram: t.me/hotpepperportal
               </a>
-              <a
-                href="https://t.me/"
-                target="_blank"
-                rel="noreferrer"
-                className="block text-white/90 hover:text-amber-200 underline"
-              >
-                Telegram: t.me/hotpepper
-              </a>
-              <a href="#" className="block text-white/90 hover:text-amber-200 underline">
-                GitHub (SDK / docs)
-              </a>
+
             </div>
 
             <div className="mt-6">
-              <h4 className="text-sm text-white/80">Call to action</h4>
               <p className="text-white/90">
                 Join the heat — buy a little $PEPPA, join the socials, and post your funniest peppa memes.
                 The spiciest memes get rewards later!
